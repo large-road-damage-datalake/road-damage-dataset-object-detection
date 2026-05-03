@@ -1,0 +1,27 @@
+{
+  "type": "matrix",
+  "labels": [
+    "crack",
+    "manhole",
+    "pothole"
+  ],
+  "data": [
+    [
+      1375,
+      287,
+      513
+    ],
+    [
+      287,
+      759,
+      236
+    ],
+    [
+      513,
+      236,
+      795
+    ]
+  ],
+  "title": "Co-occurrence Matrix",
+  "description": "Cell [i,j] is number of images that contain both classes i and j."
+}

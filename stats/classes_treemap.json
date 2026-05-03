@@ -1,0 +1,23 @@
+{
+  "type": "treemap",
+  "title": "Average area of class objects on image",
+  "series": [
+    {
+      "data": [
+        {
+          "x": "crack",
+          "y": 5.7094
+        },
+        {
+          "x": "pothole",
+          "y": 1.3274
+        },
+        {
+          "x": "manhole",
+          "y": 0.7469
+        }
+      ]
+    }
+  ],
+  "value_unit": "%"
+}

@@ -1,0 +1,22 @@
+{
+  "type": "bar",
+  "title": "Class Distribution",
+  "data": {
+    "labels": [
+      "manhole",
+      "pothole",
+      "crack"
+    ],
+    "values": [
+      957,
+      1261,
+      2519
+    ],
+    "total": 4737,
+    "percentages": [
+      20.2,
+      26.62,
+      53.18
+    ]
+  }
+}

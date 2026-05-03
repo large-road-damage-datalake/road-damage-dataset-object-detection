@@ -1,0 +1,68 @@
+{
+  "type": "heatmap",
+  "title": "Objects on images - distribution for every class",
+  "x_labels": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+  ],
+  "y_labels": [
+    "crack",
+    "pothole",
+    "manhole"
+  ],
+  "z": [
+    [
+      634,
+      690,
+      391,
+      183,
+      76,
+      23,
+      6,
+      5,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      1214,
+      536,
+      136,
+      77,
+      28,
+      9,
+      6,
+      0,
+      0,
+      2,
+      0,
+      1
+    ],
+    [
+      1250,
+      590,
+      146,
+      18,
+      4,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  "description": "Value = number of images where class has exactly x objects."
+}

@@ -1,0 +1,57 @@
+{
+  "columns": [
+    "Class",
+    "Object count",
+    "Avg area (%)",
+    "Max area (%)",
+    "Min area (%)",
+    "Min height (px)",
+    "Min height (%)",
+    "Max height (px)",
+    "Max height (%)",
+    "Avg height (px)",
+    "Avg height (%)"
+  ],
+  "data": [
+    [
+      "crack",
+      2519,
+      3.1165,
+      91.6667,
+      0.0,
+      0.0,
+      0.0,
+      359.0,
+      99.7222,
+      51.26,
+      14.2397
+    ],
+    [
+      "pothole",
+      1261,
+      0.8368,
+      39.1319,
+      0.0195,
+      5.0,
+      1.3889,
+      230.0,
+      63.8889,
+      24.49,
+      6.8037
+    ],
+    [
+      "manhole",
+      957,
+      0.5924,
+      7.2109,
+      0.0365,
+      5.0,
+      1.3889,
+      84.0,
+      23.3333,
+      20.45,
+      5.6804
+    ]
+  ],
+  "description": "Area and height are relative to image size where (%) columns are 0-100 scale."
+}

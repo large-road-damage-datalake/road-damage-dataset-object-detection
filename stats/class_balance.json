@@ -1,0 +1,40 @@
+{
+  "columns": [
+    "Class",
+    "Images",
+    "Objects",
+    "Count on image, average",
+    "Area on image, average (%)"
+  ],
+  "data": [
+    [
+      "crack",
+      1375,
+      2519,
+      1.832,
+      5.7094
+    ],
+    [
+      "pothole",
+      795,
+      1261,
+      1.5862,
+      1.3274
+    ],
+    [
+      "manhole",
+      759,
+      957,
+      1.2609,
+      0.7469
+    ]
+  ],
+  "description": "Images column counts images containing at least one object of class.",
+  "options": {
+    "sort": {
+      "columnIndex": 2,
+      "order": "desc"
+    },
+    "pageSize": 100
+  }
+}

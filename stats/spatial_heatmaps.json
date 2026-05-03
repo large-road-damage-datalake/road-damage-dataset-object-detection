@@ -1,0 +1,18 @@
+{
+  "generated": true,
+  "dir": "visualizations/spatial_heatmaps",
+  "classes": [
+    {
+      "class": "crack",
+      "file": "visualizations/spatial_heatmaps/crack.png"
+    },
+    {
+      "class": "pothole",
+      "file": "visualizations/spatial_heatmaps/pothole.png"
+    },
+    {
+      "class": "manhole",
+      "file": "visualizations/spatial_heatmaps/manhole.png"
+    }
+  ]
+}

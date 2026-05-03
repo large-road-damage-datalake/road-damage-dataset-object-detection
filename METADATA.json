@@ -1,0 +1,257 @@
+{
+  "schema_version": "1.0",
+  "basic_info": {
+    "id": "road-damage-dataset-object-detection",
+    "name": "Road Damage Dataset: Potholes, Cracks and Manholes",
+    "short_name": "road-damage-od",
+    "description": "Object detection packaging of a real-world road surface dataset with pothole, crack, and manhole classes released on Zenodo.",
+    "year": 2026
+  },
+  "project_context": {
+    "task": "object_detection",
+    "tasks": [
+      "object_detection"
+    ],
+    "damage_types": [
+      "pothole",
+      "crack"
+    ],
+    "task_classification": {
+      "primary_task": "object_detection"
+    },
+    "label_taxonomy_version": "road_damage_v2"
+  },
+  "imaging_setup": {
+    "camera": "GoPro HERO7 and Samsung Galaxy A14",
+    "camera_viewpoint": [
+      "wide-view"
+    ],
+    "resolution": "640x360",
+    "lighting_conditions": "Outdoor daylight with varying weather and illumination",
+    "capture_height_mm": "Not reported",
+    "geotagged": false,
+    "resolution_details": [
+      {
+        "resolution": "640x360",
+        "count": 2009
+      }
+    ],
+    "resolution_by_country": [
+      {
+        "name": "Italy",
+        "resolutions": [
+          "640x360"
+        ],
+        "resolution_details": [
+          {
+            "resolution": "640x360",
+            "count": 2009
+          }
+        ]
+      }
+    ]
+  },
+  "annotation_schema": [
+    {
+      "type": "bounding_box",
+      "description": "YOLO axis-aligned bounding boxes, COCO JSON annotations",
+      "classes": [
+        {
+          "id": 1,
+          "name": "pothole",
+          "description": "Bowl-shaped depression or hole in pavement surface",
+          "color": "#6A1B9A",
+          "canonical_name": "pothole",
+          "instances": 1261
+        },
+        {
+          "id": 2,
+          "name": "crack",
+          "description": "Linear fracture on road surface",
+          "color": "#E64A19",
+          "canonical_name": "crack",
+          "instances": 2519
+        },
+        {
+          "id": 3,
+          "name": "manhole",
+          "description": "Manhole cover / utility access cover visible on road",
+          "color": "#455A64",
+          "canonical_name": "context.street_inventory",
+          "instances": 957
+        }
+      ]
+    }
+  ],
+  "class_taxonomy": {
+    "version": "road_damage_v2",
+    "classes": [
+      {
+        "canonical_name": "pothole",
+        "display_name": "Pothole",
+        "damage_family": "pothole",
+        "damage_subtype": "generic",
+        "role": "damage_target",
+        "semantic_role": "damage",
+        "training_role": "target",
+        "status": "stable",
+        "is_damage_target": true,
+        "aliases": [
+          "Pothole"
+        ],
+        "source_labels": [
+          "pothole"
+        ],
+        "taxonomy_source": "codebook",
+        "taxonomy_unresolved": false,
+        "mapping_type": "codebook-based",
+        "mapping_confidence": "high"
+      },
+      {
+        "canonical_name": "crack",
+        "display_name": "Crack",
+        "damage_family": "crack",
+        "damage_subtype": "generic",
+        "role": "damage_target",
+        "semantic_role": "damage",
+        "training_role": "target",
+        "status": "stable",
+        "is_damage_target": true,
+        "aliases": [
+          "Crack"
+        ],
+        "source_labels": [
+          "crack"
+        ],
+        "taxonomy_source": "codebook",
+        "taxonomy_unresolved": false,
+        "mapping_type": "codebook-based",
+        "mapping_confidence": "high"
+      },
+      {
+        "canonical_name": "context.street_inventory",
+        "display_name": "Manhole",
+        "damage_family": "context_non_damage",
+        "damage_subtype": "street_inventory",
+        "role": "context",
+        "semantic_role": "road_feature",
+        "training_role": "context",
+        "status": "dataset_specific",
+        "is_damage_target": false,
+        "aliases": [
+          "Manhole"
+        ],
+        "source_labels": [
+          "manhole"
+        ],
+        "taxonomy_source": "codebook",
+        "taxonomy_unresolved": false,
+        "mapping_type": "codebook-based",
+        "mapping_confidence": "high"
+      }
+    ],
+    "damage_types": [
+      "pothole",
+      "crack"
+    ],
+    "unresolved_labels": []
+  },
+  "statistics": {
+    "n_images": 2009,
+    "n_annotations": 4737,
+    "n_images_with_annotations": 2009,
+    "average_annotations_per_image": 2.3578894972623194,
+    "dataset_size": "184.08 MB",
+    "dataset_size_bytes": 193026364,
+    "dataset_file_count": 4018,
+    "image_format": "YOLO, COCO",
+    "class_distribution": {
+      "manhole": 957,
+      "pothole": 1261,
+      "crack": 2519
+    },
+    "split": {
+      "data": {
+        "n_images": 2009,
+        "percentage": 1.0,
+        "n_images_with_annotations": 2009,
+        "annotation_coverage": 1.0,
+        "dataset_size": "184.08 MB",
+        "dataset_size_bytes": 193026364,
+        "dataset_file_count": 4018
+      }
+    }
+  },
+  "geographic_coverage": {
+    "countries": [
+      {
+        "name": "Italy",
+        "image_count": 2009,
+        "annotated_image_count": 2009,
+        "annotation_coverage": 1.0
+      }
+    ],
+    "temporal_scope": "Published 2026"
+  },
+  "quality_assurance": {
+    "annotation_quality": "Annotations provided in YOLO and COCO formats by source dataset",
+    "inter_annotator_agreement": "Not reported",
+    "review_status": "Published dataset"
+  },
+  "authors": [
+    {
+      "name": "Enrico Giordani",
+      "affiliation": "Sapienza University",
+      "role": "Dataset Creator"
+    },
+    {
+      "name": "Lorenzo Arcioni",
+      "affiliation": "Sapienza University",
+      "role": "Dataset Creator"
+    },
+    {
+      "name": "Manuel Gil-Mart\u00edn",
+      "affiliation": "Universidad Polit\u00e9cnica de Madrid (UPM)",
+      "role": "Dataset Creator"
+    },
+    {
+      "name": "Gian Luca Foresti",
+      "affiliation": "University of Udine",
+      "role": "Dataset Creator"
+    },
+    {
+      "name": "Marco Raoul Marini",
+      "affiliation": "Sapienza University",
+      "role": "Dataset Creator"
+    }
+  ],
+  "license": "CC BY 4.0",
+  "links": {
+    "github": "https://github.com/large-road-damage-datalake/road-damage-dataset-object-detection",
+    "download": "https://zenodo.org/records/18528034",
+    "doi": "https://doi.org/10.5281/zenodo.18528034",
+    "paper": "https://doi.org/10.1038/s41598-026-46679-4",
+    "homepage": "https://zenodo.org/records/18528034"
+  },
+  "citation": {
+    "bibtex": "@article{giordani2026road,\n  title = {Real-world road damage dataset with potholes, cracks, and maintenance holes},\n  author = {Giordani, Enrico and Arcioni, Lorenzo and Gil-Martin, Manuel and Foresti, Gian Luca and Marini, Marco Raoul},\n  journal = {Scientific Reports},\n  year = {2026},\n  doi = {10.1038/s41598-026-46679-4},\n  url = {https://doi.org/10.1038/s41598-026-46679-4}\n}"
+  },
+  "tags": [
+    "object-detection",
+    "road-damage",
+    "pothole",
+    "crack",
+    "manhole",
+    "yolo",
+    "coco",
+    "italy",
+    "zenodo"
+  ],
+  "source_publication": {
+    "dataset_doi": "10.5281/zenodo.18528034",
+    "article_doi": "10.1038/s41598-026-46679-4",
+    "article_title": "Real-world road damage dataset with potholes, cracks, and maintenance holes",
+    "journal": "Scientific Reports",
+    "year": 2026
+  }
+}
