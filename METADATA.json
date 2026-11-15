@@ -22,7 +22,7 @@
     "label_taxonomy_version": "road_damage_v2"
   },
   "imaging_setup": {
-    "camera": "GoPro HERO7 and Samsung Galaxy A14",
+    "camera": "GoPro HERO7 mounted on a moving vehicle and Samsung Galaxy A14 smartphone for stationary captures",
     "camera_viewpoint": [
       "wide-view"
     ],
@@ -178,8 +178,14 @@
         "annotation_coverage": 1.0,
         "dataset_size": "184.08 MB",
         "dataset_size_bytes": 193026364,
-        "dataset_file_count": 4018
+        "dataset_file_count": 4018,
+        "annotated": true
       }
+    },
+    "n_images_in_annotated_splits": 2009,
+    "integrity": {
+      "boxes_clipped_to_image": 45,
+      "degenerate_boxes": 1
     }
   },
   "geographic_coverage": {
@@ -191,10 +197,10 @@
         "annotation_coverage": 1.0
       }
     ],
-    "temporal_scope": "Published 2026"
+    "temporal_scope": "Published 2026 (Zenodo 2026-02-08); collected in urban and rural areas around Rome and Sacrofano, Italy"
   },
   "quality_assurance": {
-    "annotation_quality": "Annotations provided in YOLO and COCO formats by source dataset",
+    "annotation_quality": "Annotations provided in YOLO boxes, COCO JSON and polygon (normalized quadrilateral) formats by the source dataset; the YOLO boxes and the COCO file agree exactly (2,009 images, 4,737 boxes). Manholes are included deliberately to reduce pothole false positives. One crack box has zero height and 45 boxes extend slightly past the image edge (median under 2 px); they are kept and clipped in the statistics. The source provides no official train/val/test split.",
     "inter_annotator_agreement": "Not reported",
     "review_status": "Published dataset"
   },
@@ -231,7 +237,8 @@
     "download": "https://zenodo.org/records/18528034",
     "doi": "https://doi.org/10.5281/zenodo.18528034",
     "paper": "https://doi.org/10.1038/s41598-026-46679-4",
-    "homepage": "https://zenodo.org/records/18528034"
+    "homepage": "https://zenodo.org/records/18528034",
+    "source_code": "https://github.com/lorenzo-arcioni/Road-Damage-Detection-Dataset"
   },
   "citation": {
     "bibtex": "@article{giordani2026road,\n  title = {Real-world road damage dataset with potholes, cracks, and maintenance holes},\n  author = {Giordani, Enrico and Arcioni, Lorenzo and Gil-Martin, Manuel and Foresti, Gian Luca and Marini, Marco Raoul},\n  journal = {Scientific Reports},\n  year = {2026},\n  doi = {10.1038/s41598-026-46679-4},\n  url = {https://doi.org/10.1038/s41598-026-46679-4}\n}"

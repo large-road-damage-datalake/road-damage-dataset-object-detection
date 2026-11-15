@@ -11,6 +11,12 @@ Road Damage Dataset: Potholes, Cracks and Manholes is a task-specific object det
 - Annotation format: YOLO TXT bounding boxes, COCO JSON annotations 
 - Split: no official train/val/test split is provided in source release
 
+## Acquisition
+
+- Collected in urban and rural areas around Rome and Sacrofano, Italy, with a GoPro HERO7 mounted on a moving vehicle and a Samsung Galaxy A14 smartphone for stationary captures.
+- All images are 640x360; the footage varies in lighting, perspective, pavement texture, weather and speed (0-50 km/h).
+- Manholes are included deliberately to reduce pothole false positives. The source also provides polygon annotations (normalized quadrilaterals).
+
 ## Source Dataset
 
 - Name: Road Damage Dataset: Potholes, Cracks and Manholes

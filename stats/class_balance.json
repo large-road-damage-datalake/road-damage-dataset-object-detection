@@ -12,21 +12,21 @@
       1375,
       2519,
       1.832,
-      5.7094
+      5.7065
     ],
     [
       "pothole",
       795,
       1261,
       1.5862,
-      1.3274
+      1.3272
     ],
     [
       "manhole",
       759,
       957,
       1.2609,
-      0.7469
+      0.7466
     ]
   ],
   "description": "Images column counts images containing at least one object of class.",
