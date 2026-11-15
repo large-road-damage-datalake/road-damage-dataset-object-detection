@@ -1,13 +1,12 @@
 {
   "samples": [
     {
-      "file": "sample_01_c2_manhole-pothole.jpg",
-      "source": "D:/PhD/Datasets/object_detection/Road Damage Dataset - Potholes, Cracks and Manholes/images\\vlcsnap-00078.jpg",
+      "file": "sample_01_c1_pothole.jpg",
+      "source": "D:/PhD/Datasets/object_detection/Road Damage Dataset - Potholes, Cracks and Manholes/images\\20250219_165344.jpg",
       "classes": [
-        "manhole",
         "pothole"
       ],
-      "num_classes": 2,
+      "num_classes": 1,
       "objects": 2,
       "image_size": {
         "width": 640,
@@ -20,7 +19,7 @@
       "annotation_mode": "bbox",
       "annotation_format": "yolo",
       "annotated_file": null,
-      "annotation_file": "annotations/sample_01_c2_manhole-pothole_annotation.txt",
+      "annotation_file": "annotations/sample_01_c1_pothole_annotation.txt",
       "class_map": {
         "0": "pothole",
         "1": "crack",
@@ -30,7 +29,7 @@
     },
     {
       "file": "sample_02_c1_crack.jpg",
-      "source": "D:/PhD/Datasets/object_detection/Road Damage Dataset - Potholes, Cracks and Manholes/images\\vlcsnap-2025-02-18-18h47m36s452.jpg",
+      "source": "D:/PhD/Datasets/object_detection/Road Damage Dataset - Potholes, Cracks and Manholes/images\\20250219_164905.jpg",
       "classes": [
         "crack"
       ],
@@ -138,15 +137,14 @@
       "slider_ready": true
     },
     {
-      "file": "sample_06_c3_crack-manhole-pothole.jpg",
-      "source": "D:/PhD/Datasets/object_detection/Road Damage Dataset - Potholes, Cracks and Manholes/images\\20250216_164325.jpg",
+      "file": "sample_06_c2_crack-pothole.jpg",
+      "source": "D:/PhD/Datasets/object_detection/Road Damage Dataset - Potholes, Cracks and Manholes/images\\20250219_165411.jpg",
       "classes": [
         "crack",
-        "manhole",
         "pothole"
       ],
-      "num_classes": 3,
-      "objects": 9,
+      "num_classes": 2,
+      "objects": 3,
       "image_size": {
         "width": 640,
         "height": 360
@@ -158,7 +156,7 @@
       "annotation_mode": "bbox",
       "annotation_format": "yolo",
       "annotated_file": null,
-      "annotation_file": "annotations/sample_06_c3_crack-manhole-pothole_annotation.txt",
+      "annotation_file": "annotations/sample_06_c2_crack-pothole_annotation.txt",
       "class_map": {
         "0": "pothole",
         "1": "crack",
@@ -167,10 +165,38 @@
       "slider_ready": true
     },
     {
-      "file": "sample_07_c1_crack.jpg",
-      "source": "D:/PhD/Datasets/object_detection/Road Damage Dataset - Potholes, Cracks and Manholes/images\\vlcsnap_2025-03-16-15h25m32s867.jpg",
+      "file": "sample_07_c2_crack-manhole.jpg",
+      "source": "D:/PhD/Datasets/object_detection/Road Damage Dataset - Potholes, Cracks and Manholes/images\\vlcsnap-2025-02-18-18h46m18s546.jpg",
       "classes": [
-        "crack"
+        "crack",
+        "manhole"
+      ],
+      "num_classes": 2,
+      "objects": 2,
+      "image_size": {
+        "width": 640,
+        "height": 360
+      },
+      "resized_from": {
+        "width": 640,
+        "height": 360
+      },
+      "annotation_mode": "bbox",
+      "annotation_format": "yolo",
+      "annotated_file": null,
+      "annotation_file": "annotations/sample_07_c2_crack-manhole_annotation.txt",
+      "class_map": {
+        "0": "pothole",
+        "1": "crack",
+        "2": "manhole"
+      },
+      "slider_ready": true
+    },
+    {
+      "file": "sample_08_c1_pothole.jpg",
+      "source": "D:/PhD/Datasets/object_detection/Road Damage Dataset - Potholes, Cracks and Manholes/images\\20250219_165709.jpg",
+      "classes": [
+        "pothole"
       ],
       "num_classes": 1,
       "objects": 1,
@@ -185,7 +211,7 @@
       "annotation_mode": "bbox",
       "annotation_format": "yolo",
       "annotated_file": null,
-      "annotation_file": "annotations/sample_07_c1_crack_annotation.txt",
+      "annotation_file": "annotations/sample_08_c1_pothole_annotation.txt",
       "class_map": {
         "0": "pothole",
         "1": "crack",
@@ -194,42 +220,14 @@
       "slider_ready": true
     },
     {
-      "file": "sample_08_c1_crack.jpg",
-      "source": "D:/PhD/Datasets/object_detection/Road Damage Dataset - Potholes, Cracks and Manholes/images\\20250219_165339.jpg",
+      "file": "sample_09_c2_manhole-pothole.jpg",
+      "source": "D:/PhD/Datasets/object_detection/Road Damage Dataset - Potholes, Cracks and Manholes/images\\vlcsnap-2025-02-18-23h28m21s081.jpg",
       "classes": [
-        "crack"
-      ],
-      "num_classes": 1,
-      "objects": 1,
-      "image_size": {
-        "width": 640,
-        "height": 360
-      },
-      "resized_from": {
-        "width": 640,
-        "height": 360
-      },
-      "annotation_mode": "bbox",
-      "annotation_format": "yolo",
-      "annotated_file": null,
-      "annotation_file": "annotations/sample_08_c1_crack_annotation.txt",
-      "class_map": {
-        "0": "pothole",
-        "1": "crack",
-        "2": "manhole"
-      },
-      "slider_ready": true
-    },
-    {
-      "file": "sample_09_c3_crack-manhole-pothole.jpg",
-      "source": "D:/PhD/Datasets/object_detection/Road Damage Dataset - Potholes, Cracks and Manholes/images\\20250216_164541.jpg",
-      "classes": [
-        "crack",
         "manhole",
         "pothole"
       ],
-      "num_classes": 3,
-      "objects": 6,
+      "num_classes": 2,
+      "objects": 2,
       "image_size": {
         "width": 640,
         "height": 360
@@ -241,7 +239,7 @@
       "annotation_mode": "bbox",
       "annotation_format": "yolo",
       "annotated_file": null,
-      "annotation_file": "annotations/sample_09_c3_crack-manhole-pothole_annotation.txt",
+      "annotation_file": "annotations/sample_09_c2_manhole-pothole_annotation.txt",
       "class_map": {
         "0": "pothole",
         "1": "crack",
