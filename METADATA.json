@@ -77,7 +77,7 @@
           "name": "manhole",
           "description": "Manhole cover / utility access cover visible on road",
           "color": "#455A64",
-          "canonical_name": "context.street_inventory",
+          "canonical_name": "context.manhole",
           "instances": 957
         }
       ]
@@ -104,7 +104,7 @@
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook-based",
+        "mapping_type": "codebook",
         "mapping_confidence": "high"
       },
       {
@@ -125,28 +125,32 @@
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook-based",
+        "mapping_type": "codebook",
         "mapping_confidence": "high"
       },
       {
-        "canonical_name": "context.street_inventory",
+        "canonical_name": "context.manhole",
         "display_name": "Manhole",
         "damage_family": "context_non_damage",
-        "damage_subtype": "street_inventory",
+        "damage_subtype": "manhole",
         "role": "context",
         "semantic_role": "road_feature",
         "training_role": "context",
         "status": "dataset_specific",
         "is_damage_target": false,
         "aliases": [
-          "Manhole"
+          "manhole",
+          "Manhole",
+          "manhole cover",
+          "Manhole Cover",
+          "manhole_cover"
         ],
         "source_labels": [
           "manhole"
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook-based",
+        "mapping_type": "codebook",
         "mapping_confidence": "high"
       }
     ],
