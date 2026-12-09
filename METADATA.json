@@ -4,7 +4,7 @@
     "id": "road-damage-dataset-object-detection",
     "name": "Road Damage Dataset: Potholes, Cracks and Manholes",
     "short_name": "road-damage-od",
-    "description": "Object detection packaging of a real-world road surface dataset with pothole, crack, and manhole classes released on Zenodo.",
+    "description": "Road Damage Dataset: Potholes, Cracks and Manholes is a real-world road surface dataset with pothole, crack, and manhole classes, released on Zenodo.",
     "year": 2026
   },
   "project_context": {
