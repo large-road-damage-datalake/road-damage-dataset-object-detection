@@ -105,7 +105,8 @@
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
         "mapping_type": "codebook",
-        "mapping_confidence": "high"
+        "mapping_confidence": "high",
+        "description": "Bowl-shaped hole where pavement material has broken away."
       },
       {
         "canonical_name": "crack",
@@ -126,7 +127,8 @@
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
         "mapping_type": "codebook",
-        "mapping_confidence": "high"
+        "mapping_confidence": "high",
+        "description": "Linear fracture in the pavement surface. Used when the source does not distinguish crack types."
       },
       {
         "canonical_name": "context.manhole",
@@ -151,7 +153,8 @@
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
         "mapping_type": "codebook",
-        "mapping_confidence": "high"
+        "mapping_confidence": "high",
+        "description": "Manhole or utility access cover set in the road surface."
       }
     ],
     "damage_types": [
