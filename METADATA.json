@@ -19,7 +19,7 @@
     "task_classification": {
       "primary_task": "object_detection"
     },
-    "label_taxonomy_version": "road_damage_v2.1"
+    "label_taxonomy_version": "road_damage_v2.2"
   },
   "imaging_setup": {
     "camera": "GoPro HERO7 mounted on a moving vehicle and Samsung Galaxy A14 smartphone for stationary captures",
@@ -62,7 +62,10 @@
           "description": "Bowl-shaped depression or hole in pavement surface",
           "color": "#6A1B9A",
           "canonical_name": "pothole",
-          "instances": 1261
+          "instances": 1261,
+          "source_values": [
+            0
+          ]
         },
         {
           "id": 2,
@@ -70,7 +73,10 @@
           "description": "Linear fracture on road surface",
           "color": "#E64A19",
           "canonical_name": "crack",
-          "instances": 2519
+          "instances": 2519,
+          "source_values": [
+            1
+          ]
         },
         {
           "id": 3,
@@ -78,13 +84,19 @@
           "description": "Manhole cover / utility access cover visible on road",
           "color": "#455A64",
           "canonical_name": "context.manhole",
-          "instances": 957
+          "instances": 957,
+          "source_values": [
+            2
+          ]
         }
-      ]
+      ],
+      "label_encoding": {
+        "kind": "yolo_class_index"
+      }
     }
   ],
   "class_taxonomy": {
-    "version": "road_damage_v2.1",
+    "version": "road_damage_v2.2",
     "classes": [
       {
         "canonical_name": "pothole",
@@ -104,7 +116,7 @@
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook",
+        "mapping_type": "exact",
         "mapping_confidence": "high",
         "description": "Bowl-shaped hole where pavement material has broken away."
       },
@@ -126,7 +138,7 @@
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook",
+        "mapping_type": "exact",
         "mapping_confidence": "high",
         "description": "Linear fracture in the pavement surface. Used when the source does not distinguish crack types."
       },
@@ -138,21 +150,17 @@
         "role": "context",
         "semantic_role": "road_feature",
         "training_role": "context",
-        "status": "dataset_specific",
+        "status": "stable",
         "is_damage_target": false,
         "aliases": [
-          "manhole",
-          "Manhole",
-          "manhole cover",
-          "Manhole Cover",
-          "manhole_cover"
+          "Manhole"
         ],
         "source_labels": [
           "manhole"
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook",
+        "mapping_type": "exact",
         "mapping_confidence": "high",
         "description": "Manhole or utility access cover set in the road surface."
       }
