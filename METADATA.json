@@ -19,7 +19,7 @@
     "task_classification": {
       "primary_task": "object_detection"
     },
-    "label_taxonomy_version": "road_damage_v2"
+    "label_taxonomy_version": "road_damage_v2.1"
   },
   "imaging_setup": {
     "camera": "GoPro HERO7 mounted on a moving vehicle and Samsung Galaxy A14 smartphone for stationary captures",
@@ -84,7 +84,7 @@
     }
   ],
   "class_taxonomy": {
-    "version": "road_damage_v2",
+    "version": "road_damage_v2.1",
     "classes": [
       {
         "canonical_name": "pothole",
