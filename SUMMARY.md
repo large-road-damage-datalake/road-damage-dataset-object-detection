@@ -9,3 +9,7 @@
 
 Primary reference:
 - Paper DOI: https://doi.org/10.1038/s41598-026-46679-4
+
+## Notes
+
+- 5 files are byte-identical copies of other files in the package. LRDDB image totals count each image once, so this package adds 2,004 unique images.

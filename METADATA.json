@@ -203,6 +203,14 @@
       "degenerate_boxes": 1
     }
   },
+  "image_overlap": {
+    "n_unique_images": 2004,
+    "rule": "Copies, resized copies and crops of an image in another LRDDB package count once, in the package that holds the original.",
+    "audit_date": "2026-12-10",
+    "counted_elsewhere": [],
+    "duplicate_files": 5,
+    "reused_by": []
+  },
   "geographic_coverage": {
     "countries": [
       {
